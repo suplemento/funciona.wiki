@@ -6,7 +6,7 @@ Chega a ser cansativo a quantidade de pessoas que me perguntam se o Genius X rea
 
 **→ Atenção: essa página não representa o site oficial.
 
-Nessa página vou explicar exatamente porque o [Genius X funciona sim](http://www.classaude.com.br/genius-x-funciona) e onde você pode encontrar o original!
+Nessa página vou explicar exatamente porque o [Genius X funciona](http://www.classaude.com.br/genius-x-funciona) sim e onde você pode encontrar o original!
 
 ## Os Ingredientes Especiais
 
