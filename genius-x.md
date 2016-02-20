@@ -16,3 +16,6 @@ Através deste suporte cerebral, é possível melhorar diversos aspectos da vida
 
 É tudo uma grande questão de inteligência, quem tem mais, ganha, simples assim!
 
+Entender exatamente que esse é o fator que diferencia os bons e os homens e mulheres de sucesso dos fracassados é um ponto crucial, por isso recomendo a todos que comecem a tomar ainda hoje o Genius X e abracem essa causa de se tornarem pessoas melhores.
+
+O autodesenvolvimento se torna piada perto de um cérebro otimizado!
