@@ -1,1 +1,0 @@
-# Genius X: Será que Funciona Mesmo?
