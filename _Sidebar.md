@@ -1,1 +1,1 @@
-![](http://www.soupenelopecharmosa.com.br/wp-content/uploads/2016/01/genius-x-300-250.png)
+Saiba tudo sobre o Genius X nessa página!
