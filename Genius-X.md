@@ -1,0 +1,1 @@
+Seja muito bem vindo a essa **opinião honesta sobre o Genius X**.
